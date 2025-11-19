@@ -6,4 +6,7 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   vite: { plugins: [tailwindcss()] },
   css: ["~/assets/css/main.css"],
+  modules: ["@pinia/nuxt"],
+
+  runtimeConfig: { public: { backendUrl: process.env.BACKEND_URL } },
 });
